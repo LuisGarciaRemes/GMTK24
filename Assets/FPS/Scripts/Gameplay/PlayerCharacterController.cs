@@ -16,7 +16,7 @@ namespace Unity.FPS.Gameplay
         [Header("General")] [Tooltip("Force applied downward when in the air")]
         [SerializeField]private float m_GravityDownForce = 20f;
 
-        public float gravityDownForce => ScaleBasedOnSize ? m_GravityDownForce * transform.localScale.y: m_GravityDownForce;
+        public float gravityDownForce => m_GravityDownForce;
 
         [Tooltip("Physic layers checked to consider the player grounded")]
         public LayerMask GroundCheckLayers = -1;
@@ -27,7 +27,7 @@ namespace Unity.FPS.Gameplay
         [Header("Movement")] [Tooltip("Max movement speed when grounded (when not sprinting)")]
         [SerializeField]private float m_MaxSpeedOnGround = 10f;
 
-        public float maxSpeedOnGround => ScaleBasedOnSize? m_MaxSpeedOnGround * transform.localScale.y: m_MaxSpeedOnGround;
+        public float maxSpeedOnGround => m_MaxSpeedOnGround;
 
         [Tooltip(
             "Sharpness for the movement when grounded, a low value will make the player accelerate and decelerate slowly, a high value will do the opposite")]
@@ -38,12 +38,12 @@ namespace Unity.FPS.Gameplay
 
         [Tooltip("Max movement speed when not grounded")]
         [SerializeField] private float m_MaxSpeedInAir = 10f;
-        public float maxSpeedInAir => ScaleBasedOnSize? m_MaxSpeedInAir * transform.localScale.y: m_MaxSpeedInAir;
+        public float maxSpeedInAir => m_MaxSpeedInAir;
 
         [Tooltip("Acceleration speed when in the air")]
         [SerializeField]private float m_AccelerationSpeedInAir = 25f;
 
-        public float accelerationSpeedInAir => ScaleBasedOnSize ? m_AccelerationSpeedInAir * transform.localScale.y : m_AccelerationSpeedInAir;
+        public float accelerationSpeedInAir => m_AccelerationSpeedInAir;
 
         [Tooltip("Multiplicator for the sprint speed (based on grounded speed)")]
         public float SprintSpeedModifier = 2f;
@@ -60,7 +60,7 @@ namespace Unity.FPS.Gameplay
         [Header("Jump")] [Tooltip("Force applied upward when jumping")]
         [SerializeField]private float m_JumpForce = 9f;
 
-        public float jumpForce => ScaleBasedOnSize ? m_JumpForce * transform.localScale.y : m_JumpForce;
+        public float jumpForce => m_JumpForce;
 
         [Header("Stance")] [Tooltip("Ratio (0-1) of the character height where the camera will be at")]
         public float CameraHeightRatio = 0.9f;
@@ -112,7 +112,6 @@ namespace Unity.FPS.Gameplay
         public bool HasJumpedThisFrame { get; private set; }
         public bool IsDead { get; private set; }
         public bool IsCrouching { get; private set; }
-        public bool ScaleBasedOnSize = false;
 
         public float RotationMultiplier
         {
@@ -177,6 +176,20 @@ namespace Unity.FPS.Gameplay
 
             // force the crouch state to false when starting
             SetCrouchingState(false, true);
+            UpdateCharacterHeight(true);
+        }
+
+        public void Scale(float gravity, float speedGround, float speedAir, float accAir, float jump, float height, float radius, float scale)
+        {
+            m_GravityDownForce = gravity;
+            m_MaxSpeedInAir = speedAir;
+            m_MaxSpeedOnGround = speedGround;
+            m_AccelerationSpeedInAir = accAir;
+            m_JumpForce = jump;
+            CapsuleHeightStanding = height;
+            CapsuleHeightCrouching = height / 2;
+            m_TargetCharacterHeight = IsCrouching? CapsuleHeightCrouching:CapsuleHeightStanding;
+            m_Controller.radius = radius;
             UpdateCharacterHeight(true);
         }
 
@@ -421,7 +434,7 @@ namespace Unity.FPS.Gameplay
             return Vector3.Cross(slopeNormal, directionRight).normalized;
         }
 
-        void UpdateCharacterHeight(bool force)
+        private void UpdateCharacterHeight(bool force)
         {
             // Update height instantly
             if (force)
@@ -445,7 +458,7 @@ namespace Unity.FPS.Gameplay
         }
 
         // returns false if there was an obstruction
-        bool SetCrouchingState(bool crouched, bool ignoreObstructions)
+        public bool SetCrouchingState(bool crouched, bool ignoreObstructions)
         {
             // set appropriate heights
             if (crouched)
