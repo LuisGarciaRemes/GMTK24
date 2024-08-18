@@ -42,8 +42,8 @@ public class Shrinkable : MonoBehaviour
         var scale = (inPercentScale / 100f);
         if (m_Controller && m_Player)
         {
-            m_Player.Scale(m_OGGravity*scale,m_OGSpeedGround*scale,m_OGSpeedAir *scale,m_OGAccAir*scale,m_OGJumpForce*scale, m_OriginalHeight * scale,m_OriginalRadius * scale, scale);
-            //Scale gun?
+            PlayerCharacterController.playerScale = scale;
+            m_Player.Scale(m_OGGravity*scale,m_OGSpeedGround*scale,m_OGSpeedAir *scale,m_OGAccAir*scale,m_OGJumpForce*scale, m_OriginalHeight * scale,m_OriginalRadius * scale);
         }
         else
         {

@@ -100,7 +100,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de99b30e1e73fd14e98cc5371da25d12, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Radius: 0.2
+  Radius: 0.275
   Root: {fileID: 106790115311484948}
   Tip: {fileID: 106790115311484948}
   MaxLifeTime: 5
@@ -135,8 +135,8 @@ MonoBehaviour:
     Min: 100
     Max: 100
   Radius:
-    Min: 0.2
-    Max: 0.2
+    Min: 0.275
+    Max: 0.275
   Speed:
     Min: 20
     Max: 40

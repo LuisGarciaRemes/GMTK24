@@ -4,14 +4,14 @@
     <list default="true" id="4992a1cc-337c-4f96-8454-d25b38044e96" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.GMTK24/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.GMTK24/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/FPS/Prefabs/Projectiles/ScalerProjectiles/Projectile_Disc_Scaler.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Prefabs/Projectiles/ScalerProjectiles/Projectile_Disc_Scaler.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Prefabs/Projectiles/ScalerProjectiles/Projectile_Disc_Scaler_50 Variant.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Prefabs/Projectiles/ScalerProjectiles/Projectile_Disc_Scaler_50 Variant.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Prefabs/Weapons/Scalers/Weapon_Scaler_100.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Prefabs/Weapons/Scalers/Weapon_Scaler_100.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Prefabs/Weapons/Scalers/Weapon_Scaler_50 Variant.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Prefabs/Weapons/Scalers/Weapon_Scaler_50 Variant.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Game/Shared/ShrinkArea.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Game/Shared/ShrinkArea.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Game/Shared/Shrinkable.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Game/Shared/Shrinkable.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Prefabs/Projectiles/ScalerProjectiles/Projectile_Disc_Scaler_10.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Prefabs/Projectiles/ScalerProjectiles/Projectile_Disc_Scaler_10.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Prefabs/VFX/VFX_DiskRange.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Prefabs/VFX/VFX_DiskRange.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scenes/EscapeScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scenes/EscapeScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/ChargedProjectileEffectsHandler.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/ChargedProjectileEffectsHandler.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/PlayerCharacterController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/PlayerCharacterController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/ProjectileChargeParameters.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/ProjectileChargeParameters.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/ProjectileStandard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/ProjectileStandard.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/Shrinkable.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/Shrinkable.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -100,7 +100,7 @@
       <option name="presentableId" value="Default" />
       <updated>1723907879853</updated>
       <workItem from="1723907882502" duration="7959000" />
-      <workItem from="1723924316241" duration="9167000" />
+      <workItem from="1723924316241" duration="22204000" />
     </task>
     <servers />
   </component>

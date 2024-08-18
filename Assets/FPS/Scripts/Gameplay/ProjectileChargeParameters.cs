@@ -28,11 +28,12 @@ namespace Unity.FPS.Gameplay
             ProjectileStandard proj = GetComponent<ProjectileStandard>();
             if (proj)
             {
+                var scale = PlayerCharacterController.playerScale;
                 proj.Damage = Damage.GetValueFromRatio(m_ProjectileBase.InitialCharge);
-                proj.Radius = Radius.GetValueFromRatio(m_ProjectileBase.InitialCharge);
-                proj.Speed = Speed.GetValueFromRatio(m_ProjectileBase.InitialCharge);
+                proj.Radius = Radius.GetValueFromRatio(m_ProjectileBase.InitialCharge)*transform.localScale.y;
+                proj.Speed = Speed.GetValueFromRatio(m_ProjectileBase.InitialCharge)*scale;
                 proj.GravityDownAcceleration =
-                    GravityDownAcceleration.GetValueFromRatio(m_ProjectileBase.InitialCharge);
+                    GravityDownAcceleration.GetValueFromRatio(m_ProjectileBase.InitialCharge) *scale;
             }
         }
     }

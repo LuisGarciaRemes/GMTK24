@@ -13,6 +13,8 @@ namespace Unity.FPS.Gameplay
         [Tooltip("Audio source for footsteps, jump, etc...")]
         public AudioSource AudioSource;
 
+        public Transform m_FirstPersonSocket;
+
         [Header("General")] [Tooltip("Force applied downward when in the air")]
         [SerializeField]private float m_GravityDownForce = 20f;
 
@@ -113,6 +115,8 @@ namespace Unity.FPS.Gameplay
         public bool IsDead { get; private set; }
         public bool IsCrouching { get; private set; }
 
+        public static float playerScale = 1f;
+
         public float RotationMultiplier
         {
             get
@@ -179,7 +183,7 @@ namespace Unity.FPS.Gameplay
             UpdateCharacterHeight(true);
         }
 
-        public void Scale(float gravity, float speedGround, float speedAir, float accAir, float jump, float height, float radius, float scale)
+        public void Scale(float gravity, float speedGround, float speedAir, float accAir, float jump, float height, float radius)
         {
             m_GravityDownForce = gravity;
             m_MaxSpeedInAir = speedAir;
@@ -191,6 +195,8 @@ namespace Unity.FPS.Gameplay
             m_TargetCharacterHeight = IsCrouching? CapsuleHeightCrouching:CapsuleHeightStanding;
             m_Controller.radius = radius;
             UpdateCharacterHeight(true);
+            if(m_FirstPersonSocket)
+                m_FirstPersonSocket.localScale = Vector3.one * playerScale;
         }
 
         void Update()

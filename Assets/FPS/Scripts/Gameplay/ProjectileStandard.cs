@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using Unity.FPS.Game;
 using UnityEngine;
 
@@ -66,6 +67,8 @@ namespace Unity.FPS.Gameplay
 
         const QueryTriggerInteraction k_TriggerInteraction = QueryTriggerInteraction.Collide;
 
+        private float m_StoredScale = 1f;
+        
         void OnEnable()
         {
             m_ProjectileBase = GetComponent<ProjectileBase>();
@@ -79,6 +82,17 @@ namespace Unity.FPS.Gameplay
 
         new void OnShoot()
         {
+            
+            m_StoredScale = PlayerCharacterController.playerScale;
+            Radius *= transform.localScale.y;
+            Speed *= m_StoredScale;
+            GravityDownAcceleration *= m_StoredScale ;
+
+            if (AreaOfDamage)
+            {
+                AreaOfDamage.AreaOfEffectDistance *= m_StoredScale ;
+            }
+            
             m_ShootTime = Time.time;
             m_LastRootPosition = Root.position;
             m_Velocity = transform.forward * Speed;
@@ -244,6 +258,7 @@ namespace Unity.FPS.Gameplay
             {
                 GameObject impactVfxInstance = Instantiate(ImpactVfx, point + (normal * ImpactVfxSpawnOffset),
                     Quaternion.LookRotation(normal));
+                impactVfxInstance.transform.localScale *= m_StoredScale;
                 if (ImpactVfxLifetime > 0)
                 {
                     Destroy(impactVfxInstance.gameObject, ImpactVfxLifetime);
