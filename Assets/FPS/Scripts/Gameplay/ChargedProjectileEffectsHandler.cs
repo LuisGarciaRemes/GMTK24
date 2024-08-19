@@ -34,7 +34,7 @@ namespace Unity.FPS.Gameplay
 
         void OnShoot()
         {
-            ChargingObject.transform.localScale = Scale.GetValueFromRatio(m_ProjectileBase.InitialCharge) * PlayerCharacterController.playerScale;
+            ChargingObject.transform.localScale = Scale.GetValueFromRatio(m_ProjectileBase.InitialCharge) * PlayerCharacterController.activePlayer.playerScale;
             ProjectileStandard proj = GetComponent<ProjectileStandard>();
             if (proj)
             {

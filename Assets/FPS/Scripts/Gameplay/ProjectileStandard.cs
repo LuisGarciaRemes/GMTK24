@@ -83,7 +83,7 @@ namespace Unity.FPS.Gameplay
         new void OnShoot()
         {
             
-            m_StoredScale = PlayerCharacterController.playerScale;
+            m_StoredScale = PlayerCharacterController.activePlayer.playerScale;
             Radius *= transform.localScale.y;
             Speed *= m_StoredScale;
             GravityDownAcceleration *= m_StoredScale ;

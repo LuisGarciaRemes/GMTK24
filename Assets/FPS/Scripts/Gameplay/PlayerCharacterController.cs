@@ -1,4 +1,5 @@
-﻿using Unity.FPS.Game;
+﻿using System;
+using Unity.FPS.Game;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -115,7 +116,8 @@ namespace Unity.FPS.Gameplay
         public bool IsDead { get; private set; }
         public bool IsCrouching { get; private set; }
 
-        public static float playerScale = 1f;
+        public float playerScale = 1f;
+        public static PlayerCharacterController activePlayer;
 
         public float RotationMultiplier
         {
@@ -151,6 +153,19 @@ namespace Unity.FPS.Gameplay
             ActorsManager actorsManager = FindObjectOfType<ActorsManager>();
             if (actorsManager != null)
                 actorsManager.SetPlayer(gameObject);
+
+            if (activePlayer == null)
+            {
+                activePlayer = this;
+            }
+        }
+
+        private void OnDestroy()
+        {
+            if (activePlayer == this)
+            {
+                activePlayer = null;
+            }
         }
 
         void Start()
@@ -182,8 +197,8 @@ namespace Unity.FPS.Gameplay
             SetCrouchingState(false, true);
             UpdateCharacterHeight(true);
         }
-
-        public void Scale(float gravity, float speedGround, float speedAir, float accAir, float jump, float height, float radius)
+        
+        public void Scale(float gravity, float speedGround, float speedAir, float accAir, float jump, float height, float radius, float stepOffset)
         {
             m_GravityDownForce = gravity;
             m_MaxSpeedInAir = speedAir;
@@ -195,8 +210,14 @@ namespace Unity.FPS.Gameplay
             m_TargetCharacterHeight = IsCrouching? CapsuleHeightCrouching:CapsuleHeightStanding;
             m_Controller.radius = radius;
             UpdateCharacterHeight(true);
+            m_Controller.stepOffset = stepOffset;
             if(m_FirstPersonSocket)
                 m_FirstPersonSocket.localScale = Vector3.one * playerScale;
+        }
+
+        public void Kill()
+        {
+            m_Health.Kill();
         }
 
         void Update()
