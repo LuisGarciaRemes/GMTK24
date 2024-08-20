@@ -15,7 +15,7 @@ public class TurnDoorPowerOn : MonoBehaviour
     {
         if (other.CompareTag("Player") && PlayerCharacterController.activePlayer.playerScale >= m_MinScale)
         {
-            if (Input.GetKeyDown(KeyCode.F))
+            if (Input.GetKeyDown(KeyCode.F) || Input.GetKeyDown(KeyCode.JoystickButton3))
             {
                 m_Door.enabled = true;
                 enabled = false;

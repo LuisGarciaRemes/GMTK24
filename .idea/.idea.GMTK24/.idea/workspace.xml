@@ -3,26 +3,9 @@
   <component name="ChangeListManager">
     <list default="true" id="4992a1cc-337c-4f96-8454-d25b38044e96" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.GMTK24/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.GMTK24/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Prefabs/Level/MainLvl/Ship.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Prefabs/Level/MainLvl/Ship.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scenes/EscapeScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scenes/EscapeScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scenes/IntroMenu.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scenes/IntroMenu.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scenes/LoseScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scenes/LoseScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/Jetpack.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/Jetpack.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/Shrinkable.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/Shrinkable.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Hazards/CrushingHazard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Hazards/CrushingHazard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Demo/Scripts/DoubleSlidingDoorController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Demo/Scripts/DoubleSlidingDoorController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Barrell_001.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Barrell_001.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Crate_001.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Crate_001.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Crate_002.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Crate_002.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Crate_003.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Crate_003.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Crate_004.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Crate_004.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Floor_004.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Floor_004.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Roof_Light_001.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Roof_Light_001.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Roof_Light_002.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Roof_Light_002.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Roof_Light_003.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Roof_Light_003.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Wall_Decoration_002.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Low Poly Flat Sci Fi Assets/Prefabs/Wall_Decoration_002.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ModAssets/Materials/Custom Materials/Darkness.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ModAssets/Materials/Custom Materials/Darkness.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Art/Textures/UI/ControlScheme_PopUp.png" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Art/Textures/UI/ControlScheme_PopUp.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/PlayerCharacterController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/PlayerCharacterController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Hazards/TurnDoorPowerOn.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Hazards/TurnDoorPowerOn.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -77,6 +60,14 @@
   }
 }</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
+    <configuration name="Standalone Player" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="$PROJECT_DIR$/Builds\GMTK24.exe" />
+      <option name="PROGRAM_PARAMETERS" value="" />
+      <option name="WORKING_DIRECTORY" value="E:\GitHub\GMTK24\Builds" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <method v="2" />
+    </configuration>
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\2022.3.16f1\Editor\Unity.exe" />
       <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\LuisA\GMTK24 -debugCodeOptimization" />
@@ -125,7 +116,7 @@
       <workItem from="1723907882502" duration="7959000" />
       <workItem from="1723924316241" duration="22204000" />
       <workItem from="1724017215618" duration="13538000" />
-      <workItem from="1724104665489" duration="8255000" />
+      <workItem from="1724104665489" duration="9589000" />
     </task>
     <servers />
   </component>

@@ -134,6 +134,7 @@ namespace Unity.FPS.Gameplay
 
         Health m_Health;
         PlayerInputHandler m_InputHandler;
+        public PlayerInputHandler inputHanlder => m_InputHandler;
         CharacterController m_Controller;
         PlayerWeaponsManager m_WeaponsManager;
         Actor m_Actor;
