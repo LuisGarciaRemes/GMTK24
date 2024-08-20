@@ -53,7 +53,7 @@ public class DoubleSlidingDoorController : MonoBehaviour {
 	private AudioSource audioSource;
 	private int objectsOnDoorArea	= 0;
 	private bool isClosing = false;
-
+	
 	// Use this for initialization
 	void Start () {
 		leftDoorClosedPosition	= new Vector3 (0f, 0f, 0f);
@@ -157,50 +157,52 @@ public class DoubleSlidingDoorController : MonoBehaviour {
 	}
 
 	IEnumerator OpenDoors () {
+			if (doorOpeningSoundClip != null)
+			{
+				audioSource.PlayOneShot(doorOpeningSoundClip, 0.7F);
+			}
 
-		if (doorOpeningSoundClip != null) {
-			audioSource.PlayOneShot (doorOpeningSoundClip, 0.7F);
+			status = DoubleSlidingDoorStatus.Animating;
+
+			float t = 0f;
+
+			while (t < 1f)
+			{
+				t += Time.deltaTime * speed;
+
+				halfDoorLeftTransform.localPosition = Vector3.Slerp(leftDoorClosedPosition, leftDoorOpenPosition, t);
+				halfDoorRightTransform.localPosition = Vector3.Slerp(rightDoorClosedPosition, rightDoorOpenPosition, t);
+
+				yield return null;
+			}
+
+			status = DoubleSlidingDoorStatus.Open;
 		}
-
-		status = DoubleSlidingDoorStatus.Animating;
-
-		float t = 0f;
-
-		while (t < 1f) {
-			t += Time.deltaTime * speed;
-		
-			halfDoorLeftTransform.localPosition = Vector3.Slerp(leftDoorClosedPosition, leftDoorOpenPosition, t);
-			halfDoorRightTransform.localPosition = Vector3.Slerp(rightDoorClosedPosition, rightDoorOpenPosition, t);
-
-			yield return null;
-		}
-
-		status = DoubleSlidingDoorStatus.Open;
-
-	}
 
 	IEnumerator CloseDoors ()
 	{
-		if (doorClosingSoundClip != null) {
-			audioSource.PlayOneShot(doorClosingSoundClip, 0.7F);
-		}
+		if (doorClosingSoundClip != null)
+			{
+				audioSource.PlayOneShot(doorClosingSoundClip, 0.7F);
+			}
 
-		status = DoubleSlidingDoorStatus.Animating;
+			status = DoubleSlidingDoorStatus.Animating;
 
-		float t = 0f;
+			float t = 0f;
 
-		isClosing = true;
-		while (t < 1f) {
-			t += Time.deltaTime * speed;
+			isClosing = true;
+			while (t < 1f)
+			{
+				t += Time.deltaTime * speed;
 
-			halfDoorLeftTransform.localPosition = Vector3.Slerp(leftDoorOpenPosition, leftDoorClosedPosition, t);
-			halfDoorRightTransform.localPosition = Vector3.Slerp(rightDoorOpenPosition, rightDoorClosedPosition, t);
+				halfDoorLeftTransform.localPosition = Vector3.Slerp(leftDoorOpenPosition, leftDoorClosedPosition, t);
+				halfDoorRightTransform.localPosition = Vector3.Slerp(rightDoorOpenPosition, rightDoorClosedPosition, t);
 
-			yield return null;
-		}
-		isClosing = false;
-		status = DoubleSlidingDoorStatus.Closed;
+				yield return null;
+			}
 
+			isClosing = false;
+			status = DoubleSlidingDoorStatus.Closed;
 	}
 
 	//	Forced door opening

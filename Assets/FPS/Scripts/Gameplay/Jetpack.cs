@@ -88,7 +88,7 @@ namespace Unity.FPS.Gameplay
                 // store the last time of use for refill delay
                 m_LastTimeOfUse = Time.time;
 
-                float totalAcceleration = JetpackAcceleration;
+                float totalAcceleration = JetpackAcceleration * PlayerCharacterController.activePlayer.playerScale;
 
                 // cancel out gravity
                 totalAcceleration += m_PlayerCharacterController.gravityDownForce;

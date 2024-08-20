@@ -15,6 +15,6 @@ EditorBuildSettings:
     path: Assets/FPS/Scenes/LoseScene.unity
     guid: 72e5c65a45893714484002914e3fd521
   - enabled: 1
-    path: Assets/FPS/Scenes/MainScene.unity
-    guid: d794a2ef8ba31d847ad3c19d03e2ddb9
+    path: Assets/FPS/Scenes/EscapeScene.unity
+    guid: 49c349847f687fd41930b648a90e1a37
   m_configObjects: {}

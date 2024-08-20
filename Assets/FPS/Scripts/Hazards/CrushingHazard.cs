@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.FPS.Gameplay;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -11,12 +12,9 @@ public class CrushingHazard : MonoBehaviour
     
     public Action onCrushed;
     public Action onNotCrushed;
-    
+
     private void Update()
     {
-        if(onCrushed == null && onNotCrushed == null)
-            return;
-        
         var crush = true;
         var inside = true;
         foreach (var checker in m_Checkers)
@@ -28,7 +26,14 @@ public class CrushingHazard : MonoBehaviour
         {
             if(crush)
             {
-                onCrushed?.Invoke();
+                if (onCrushed != null)
+                {
+                    onCrushed.Invoke();
+                }
+                else
+                {
+                    PlayerCharacterController.activePlayer.Kill();
+                }
             }
             else
             {

@@ -18,6 +18,7 @@ public class Shrinkable : MonoBehaviour
     private float m_OGAccAir;
 
     private Rigidbody m_RB;
+    private float m_CurrScale = 1f;
 
     private void Awake()
     {
@@ -45,6 +46,8 @@ public class Shrinkable : MonoBehaviour
     public void Scale(float inPercentScale)
     {
         var scale = (inPercentScale / 100f);
+        var changed = m_CurrScale != scale;
+        m_CurrScale = scale;
         if (m_Controller && m_Player)
         {
             PlayerCharacterController.activePlayer.playerScale = scale;
@@ -52,10 +55,10 @@ public class Shrinkable : MonoBehaviour
         }
         else
         {
-            transform.localScale = m_OriginalScale * (inPercentScale/100f);
+            transform.localScale = m_OriginalScale * scale;
         }
 
-        if (m_RB)
+        if (m_RB && changed)
         {
             m_RB.useGravity = true;
         }
