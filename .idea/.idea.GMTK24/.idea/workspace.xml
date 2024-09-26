@@ -3,9 +3,9 @@
   <component name="ChangeListManager">
     <list default="true" id="4992a1cc-337c-4f96-8454-d25b38044e96" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.GMTK24/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.GMTK24/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Art/Textures/UI/ControlScheme_PopUp.png" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Art/Textures/UI/ControlScheme_PopUp.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/PlayerCharacterController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Gameplay/PlayerCharacterController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scripts/Hazards/TurnDoorPowerOn.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scripts/Hazards/TurnDoorPowerOn.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scenes/EscapeScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scenes/EscapeScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FPS/Scenes/IntroMenu.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FPS/Scenes/IntroMenu.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -94,10 +94,10 @@
       </option>
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" ignored-value-for-modified-check="13032">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost">
       <option name="allowRunningInParallel" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" value="13032" />
+      <option name="pid" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -116,7 +116,8 @@
       <workItem from="1723907882502" duration="7959000" />
       <workItem from="1723924316241" duration="22204000" />
       <workItem from="1724017215618" duration="13538000" />
-      <workItem from="1724104665489" duration="9589000" />
+      <workItem from="1724104665489" duration="9701000" />
+      <workItem from="1724164684118" duration="1441000" />
     </task>
     <servers />
   </component>
